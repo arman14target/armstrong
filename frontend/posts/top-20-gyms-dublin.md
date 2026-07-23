@@ -9,7 +9,7 @@ updated: '2026-06-30'
 author: Armstrong Team
 related:
   - puregym-membership-guide
-  - top-20-gyms-london
+  - top-20-gyms-edinburgh
   - anytime-fitness-membership-guide
 keywords:
   - best gyms in Dublin

@@ -17,9 +17,9 @@ export function BlogIndex({ posts }: BlogIndexProps) {
           Blog
         </h1>
         <p className="blog-lead">
-          UK and Ireland gym membership guides — prices, locations, and chain
-          comparisons for Dublin, London, and beyond. Plus workout splits and
-          strength training advice for lifters who track every set.
+          City gym guides and membership comparisons — prices, locations, and
+          chain breakdowns for Dublin, London, Manchester, Miami, and beyond.
+          Plus workout splits and strength advice for lifters who track every set.
         </p>
       </section>
 

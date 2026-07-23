@@ -122,6 +122,31 @@ const SLUG_SCENES = {
     "coastal California gym with ocean breeze feel, functional training rig and kettlebells near sunny windows",
   "top-20-gyms-dublin":
     "compact European city gym with green accent walls, rowing ergs, and rainy street visible through window",
+  "top-20-gyms-manchester": [
+    "industrial northern England gym with red-brick mill loft vibe, squat racks and kettlebells, rainy street light through tall windows",
+    "busy free-weight floor in a UK budget gym with yellow-black equipment accents, empty at dawn, overcast daylight",
+    "modern Spin and HIIT studio with turf strip and battle ropes, Manchester warehouse conversion aesthetic",
+  ],
+  "top-20-gyms-miami": [
+    "empty luxury South Beach Miami gym interior, white marble and pale wood floors, floor-to-ceiling glass walls overlooking turquoise ocean and palm trees, Art Deco pastel accents, bright Florida sunlight, clean power racks and dumbbells, no people, photorealistic resort fitness club",
+    "ocean-view hotel fitness terrace with dumbbells and yoga mats, South Beach golden hour",
+    "sleek Brickell high-rise gym at dusk with neon skyline glow and empty power racks",
+  ],
+  "top-20-gyms-edinburgh": [
+    "Scottish city gym with stone wall accents and castle silhouette blurred through rain-streaked window, rowing machines in foreground",
+    "compact UK 24-hour gym with squat rack and cardio line, cool grey Edinburgh light",
+    "boutique strength studio with climbing rope and kettlebells, warm amber interior against cold outdoor light",
+  ],
+  "the-gym-group-membership-guide": [
+    "bright UK budget gym open floor with blue accent lighting on walls, rows of treadmills and free weights, absolutely no hanging signs or wall text, retail-park window daylight",
+    "close-up of Olympic barbell and plates on rubber flooring in a no-frills commercial gym, no text anywhere",
+    "empty 24-hour gym corridor with key-fob glass door and neon exit glow only as light shape, late night atmosphere, no readable writing",
+  ],
+  "puregym-vs-the-gym-group": [
+    "split composition feel of two adjacent UK budget gym floors — one yellow accent equipment, one blue accent equipment, empty aisles",
+    "side-by-side squat racks in a modern British gym, chalk dust in air, dramatic overhead lighting",
+    "membership desk and turnstile entrance of a UK low-cost gym at evening rush, soft bokeh city lights outside",
+  ],
   "planet-fitness-membership-guide":
     "large bright commercial gym cardio floor with rows of treadmills and purple accent lighting, budget fitness center atmosphere",
   "la-fitness-membership-guide":
@@ -147,12 +172,15 @@ const SLUG_SCENES = {
 const DEFAULT_SCENE =
   "editorial fitness photograph, gym equipment, atmospheric lighting, no people in close-up";
 
-function visualSceneFromSlug(slug) {
-  return SLUG_SCENES[slug] ?? DEFAULT_SCENE;
+/** @returns {string[]} One or more visual scenes (first = hero). */
+function visualScenesFromSlug(slug) {
+  const entry = SLUG_SCENES[slug];
+  if (Array.isArray(entry) && entry.length > 0) return entry;
+  if (typeof entry === "string") return [entry];
+  return [DEFAULT_SCENE];
 }
 
-function buildPrompt(slug) {
-  const scene = visualSceneFromSlug(slug);
+function buildPrompt(scene) {
   return [
     "Editorial fitness photograph for a strength training blog.",
     scene,
@@ -160,6 +188,16 @@ function buildPrompt(slug) {
     "Photorealistic, no faces in close-up.",
     NO_TEXT_SUFFIX,
   ].join(" ");
+}
+
+function imageRelPathFor(slugId, index, extension) {
+  const suffix = index === 0 ? "" : `-${index + 1}`;
+  return `/images/blog/${slugId}${suffix}${extension}`;
+}
+
+function imageAbsPathFor(slugId, index, extension) {
+  const suffix = index === 0 ? "" : `-${index + 1}`;
+  return path.join(IMAGES_DIR, `${slugId}${suffix}${extension}`);
 }
 
 function sleep(ms) {
@@ -314,52 +352,69 @@ async function main() {
   for (const file of postFiles) {
     const slugId = file.replace(/\.md$/, "");
     const postPath = path.join(POSTS_DIR, file);
+    const scenes = visualScenesFromSlug(slugId);
 
     const { data } = matter(fs.readFileSync(postPath, "utf8"));
-
     const existingImage =
       typeof data.image === "string" ? data.image : undefined;
-    const existingAbsPath = existingImage
-      ? path.join(ROOT, "public", existingImage.replace(/^\//, ""))
-      : path.join(IMAGES_DIR, `${slugId}.jpg`);
 
-    if (!force && existingImage && fs.existsSync(existingAbsPath)) {
-      console.log(`skip ${slugId} (image exists)`);
-      skipped += 1;
-      continue;
-    }
+    for (let index = 0; index < scenes.length; index += 1) {
+      const variantLabel = index === 0 ? slugId : `${slugId}-${index + 1}`;
+      const webpAbs = imageAbsPathFor(slugId, index, ".webp");
+      const jpgAbs = imageAbsPathFor(slugId, index, ".jpg");
+      const existingAbs =
+        index === 0 && existingImage
+          ? path.join(ROOT, "public", existingImage.replace(/^\//, ""))
+          : fs.existsSync(webpAbs)
+            ? webpAbs
+            : jpgAbs;
 
-    const prompt = buildPrompt(slugId);
-    console.log(`generate ${slugId}...`);
+      if (!force && fs.existsSync(existingAbs)) {
+        console.log(`skip ${variantLabel} (image exists)`);
+        skipped += 1;
+        continue;
+      }
 
-    try {
-      const { buffer: jpegBuffer } = await generateImage(cloudflare, prompt);
-      const { buffer, extension } = await optimizeImage(jpegBuffer);
-      const imageRelPath = `/images/blog/${slugId}${extension}`;
-      const imageAbsPath = path.join(IMAGES_DIR, `${slugId}${extension}`);
+      const prompt = buildPrompt(scenes[index]);
+      console.log(`generate ${variantLabel}...`);
 
-      if (existingImage && existingImage !== imageRelPath) {
-        const oldAbsPath = path.join(
-          ROOT,
-          "public",
-          existingImage.replace(/^\//, ""),
-        );
-        if (fs.existsSync(oldAbsPath) && oldAbsPath !== imageAbsPath) {
-          fs.unlinkSync(oldAbsPath);
+      try {
+        const { buffer: jpegBuffer } = await generateImage(cloudflare, prompt);
+        const { buffer, extension } = await optimizeImage(jpegBuffer);
+        const imageRelPath = imageRelPathFor(slugId, index, extension);
+        const imageAbsPath = imageAbsPathFor(slugId, index, extension);
+
+        if (index === 0 && existingImage && existingImage !== imageRelPath) {
+          const oldAbsPath = path.join(
+            ROOT,
+            "public",
+            existingImage.replace(/^\//, ""),
+          );
+          if (fs.existsSync(oldAbsPath) && oldAbsPath !== imageAbsPath) {
+            fs.unlinkSync(oldAbsPath);
+          }
         }
-      }
 
-      fs.writeFileSync(imageAbsPath, buffer);
-      updateFrontmatterImage(postPath, imageRelPath);
-      console.log(`saved ${imageRelPath}`);
-      generated += 1;
+        // Drop sibling format if we switched jpg↔webp
+        for (const otherExt of [".jpg", ".webp"]) {
+          if (otherExt === extension) continue;
+          const otherAbs = imageAbsPathFor(slugId, index, otherExt);
+          if (fs.existsSync(otherAbs) && otherAbs !== imageAbsPath) {
+            fs.unlinkSync(otherAbs);
+          }
+        }
 
-      if (generated < postFiles.length) {
+        fs.writeFileSync(imageAbsPath, buffer);
+        if (index === 0) {
+          updateFrontmatterImage(postPath, imageRelPath);
+        }
+        console.log(`saved ${imageRelPath}`);
+        generated += 1;
         await sleep(1500);
+      } catch (error) {
+        console.error(`failed ${variantLabel}:`, getErrorMessage(error));
+        process.exitCode = 1;
       }
-    } catch (error) {
-      console.error(`failed ${slugId}:`, getErrorMessage(error));
-      process.exitCode = 1;
     }
   }
 

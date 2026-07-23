@@ -6,6 +6,10 @@ description: >-
 date: '2026-06-15'
 updated: '2026-06-23'
 author: Armstrong Team
+related:
+  - puregym-membership-guide
+  - the-gym-group-membership-guide
+  - top-20-gyms-manchester
 keywords:
   - best gyms in London
   - top gyms London UK

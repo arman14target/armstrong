@@ -1,14 +1,19 @@
 ---
-title: 'Planet Fitness Membership (2026): Prices, Locations & Equipment Guide'
+title: 'Planet Fitness Prices 2026: Classic $10 vs Black Card (What’s Included)'
 description: >-
-  Planet Fitness Classic vs Black Card pricing, 2,500+ US locations, what equipment
-  each club actually has, and who the $10/month gym suits best.
+  Planet Fitness Classic vs Black Card cost for 2026 — monthly dues, annual fee,
+  guest passes, equipment limits, and who the $10 gym is (and isn’t) right for.
 date: '2026-06-24'
-updated: '2026-06-24'
+updated: '2026-07-23'
 author: Armstrong Team
+related:
+  - top-20-gyms-miami
+  - la-fitness-membership-guide
+  - anytime-fitness-membership-guide
 keywords:
   - Planet Fitness membership cost
   - Planet Fitness Black Card price
+  - Planet Fitness prices 2026
   - Planet Fitness locations
   - Planet Fitness equipment
   - cheap gym membership USA
@@ -129,4 +134,4 @@ Many US locations operate **24/7**; some close overnight. Check your local club 
 
 ## Bottom Line
 
-Planet Fitness wins on **price and accessibility**, not elite equipment. For $10–$25/month you get a clean cardio floor, machines, and Smith work — enough to build a foundation. When you need racks and heavy iron, graduate to LA Fitness, a local iron gym, or a specialty strength club. Track every rep in Armstrong so your progress is portable when you upgrade to a bigger gym.
+Planet Fitness wins on **price and accessibility**, not elite equipment. For $10–$25/month you get a clean cardio floor, machines, and Smith work — enough to build a foundation. When you need racks and heavy iron, graduate to [LA Fitness](/blog/la-fitness-membership-guide/), a local iron gym, or check city lists like [best gyms in Miami](/blog/top-20-gyms-miami/). Start a beginner plan in Armstrong’s [free gym planner](/gym-planner/) so your progress is portable when you upgrade.

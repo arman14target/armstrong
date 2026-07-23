@@ -1,16 +1,15 @@
 ---
-title: 'PureGym Membership Prices UK and Ireland (2026) — Off-Peak, Plus and Fees'
+title: 'PureGym Cost 2026: Off-Peak vs Core vs Plus (UK & Ireland Prices)'
 description: >-
-  PureGym from ~£20/month UK and ~€25/month Ireland — Off-Peak, Core, and Plus
-  tiers, no-contract 24/7 access, and how pricing compares across England, Scotland,
-  Wales, and Ireland.
+  Exact PureGym price ranges for 2026 — Off-Peak ~£20, Core ~£28–£40, Plus multi-club.
+  Cancel rules, NI vs mainland, and whether PureGym beats The Gym Group.
 date: '2026-06-24'
-updated: '2026-06-30'
+updated: '2026-07-23'
 author: Armstrong Team
 related:
-  - top-20-gyms-dublin
-  - top-20-gyms-london
-  - anytime-fitness-membership-guide
+  - puregym-vs-the-gym-group
+  - the-gym-group-membership-guide
+  - top-20-gyms-manchester
 keywords:
   - PureGym membership cost
   - PureGym prices UK
@@ -21,6 +20,7 @@ keywords:
   - PureGym equipment
   - cheap gym UK no contract
   - 24 hour gym London
+  - PureGym vs The Gym Group
 image: /images/blog/puregym-membership-guide.webp
 ---
 
@@ -178,4 +178,4 @@ Often **The Gym Group** undercuts by ~£2–£5/month; PureGym wins on **club co
 
 ## Bottom Line
 
-PureGym owns the UK budget 24/7 segment and offers strong **Northern Ireland** coverage at low no-contract rates. Pick **Off-Peak** only if your schedule fits; most lifters need **Core or Plus** for evening rack access. Dublin readers: compare local chains first, then bookmark this guide if PureGym expands south. Scout your club at 6 PM before joining. Armstrong logs every session so your strength data travels when you switch postcodes or upgrade to a premium club.
+PureGym owns the UK budget 24/7 segment and offers strong **Northern Ireland** coverage at low no-contract rates. Pick **Off-Peak** only if your schedule fits; most lifters need **Core or Plus** for evening rack access. Still deciding vs the main rival? Read [PureGym vs The Gym Group](/blog/puregym-vs-the-gym-group/) or the full [The Gym Group membership guide](/blog/the-gym-group-membership-guide/). Dublin readers: compare [local gym prices](/blog/top-20-gyms-dublin/) first. Scout your club at 6 PM before joining, then build a plan in Armstrong’s [free gym planner](/gym-planner/) so your programme survives any club switch.
