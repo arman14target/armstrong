@@ -114,6 +114,13 @@ export function getSortedPostsData(): PostListItem[] {
   });
 }
 
+export function getPostsByIds(ids: string[]): PostListItem[] {
+  const byId = new Map(getSortedPostsData().map((post) => [post.id, post]));
+  return ids
+    .map((id) => byId.get(id))
+    .filter((post): post is PostListItem => post != null);
+}
+
 export function getAllPostIds(): string[] {
   return fs
     .readdirSync(postsDirectory)

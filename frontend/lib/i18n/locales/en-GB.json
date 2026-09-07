@@ -673,23 +673,6 @@
     "dayStreak": "{{count}} day streak",
     "prValue": "{{name}} · {{weight}} kg"
   },
-  "gym": {
-    "compareGyms": "Compare gyms",
-    "comparisonTitle": "Gym comparison",
-    "closeComparison": "Close comparison",
-    "away": "{{distance}} away",
-    "nearby": "Nearby",
-    "membership": "Membership",
-    "notListed": "Not listed —",
-    "checkSite": "check site",
-    "leastBusy": "Least busy",
-    "amenities": "Amenities",
-    "visitWebsite": "Visit website →",
-    "loadingDetail": "Reading each gym's website for prices & amenities…",
-    "loadingHint": "This can take up to a minute the first time.",
-    "enrichmentDisabled": "Live pricing & amenities aren't enabled on the server yet — showing distance and contact only.",
-    "disclaimer": "Prices & amenities are auto-gathered from each gym's website and may be incomplete or out of date. Always confirm with the gym."
-  },
   "speech": {
     "micDenied": "Microphone access denied. Allow mic permission in your browser.",
     "noSpeech": "No speech detected. Try again.",
@@ -703,9 +686,9 @@
   },
   "navigation": {
     "blog": "Blog",
+    "bodybuilders": "Bodybuilders",
     "dietPlanner": "Diet Planner",
     "gymPlanner": "Gym Planner",
-    "gymFinder": "Gym Finder",
     "app": "App",
     "privacy": "Privacy",
     "terms": "Terms",
@@ -724,6 +707,7 @@
       "headline": "One Sentence. Full Plan. Zero Cost.",
       "subhead": "Tell Armstrong your goal — lean bulk, cut, 4-day split — and get a pro-grade training and nutrition plan instantly. Track every macro, log every PR, and chat with your AI fitness coach 24/7.",
       "cta": "Generate My Free Plan",
+      "ctaSecondary": "Start Tracking Workout",
       "ctaHint": "Type one sentence about your goal — full workout & meal plan in minutes."
     },
     "tools": {
@@ -1028,48 +1012,6 @@
         "mealMacros": "Meal macros",
         "mealKcal": "{{count}} kcal"
       }
-    }
-  },
-  "gymFinder": {
-    "badge": "FREE TOOL",
-    "headline": "Find a gym near you",
-    "subhead": "Search by your location or a zip code to see nearby gyms, how far they are, and how to reach them. Then track every workout free in Armstrong.",
-    "toolSrOnly": "Gym finder",
-    "cta": {
-      "headline": "Found your gym? Track it in Armstrong",
-      "copy": "Log sets, track PRs, build your split, and sync to the cloud — free, no credit card."
-    },
-    "section": {
-      "title": "Gym finder",
-      "intro": "Find gyms near you — compare distance, ratings, and contact info.",
-      "notConfigured": "The gym finder needs the Armstrong backend configured (<0>NEXT_PUBLIC_API_URL</0>). It's not available in this build.",
-      "useLocation": "Use my location",
-      "placeholder": "Zip or city",
-      "search": "Search",
-      "searching": "Searching nearby gyms…",
-      "errorLoad": "Couldn't load nearby gyms. Please try again.",
-      "errorNotEnabled": "Gym search isn't enabled on the server yet. Check back soon.",
-      "errorLocation": "Couldn't get your location. Allow location access or search by area.",
-      "noResults": "No gyms found here. Try a wider area or a nearby city.",
-      "count_one": "{{count}} gym found",
-      "count_other": "{{count}} gyms found",
-      "compareHint": "Select 2–3 gyms to compare prices & amenities.",
-      "tip": "Tip: select gyms after searching to compare prices & amenities.",
-      "prev": "← Prev",
-      "next": "Next →",
-      "page": "Page {{current}} of {{total}}",
-      "directions": "Directions",
-      "call": "Call",
-      "website": "Website",
-      "compare": "Compare",
-      "selected": "Selected",
-      "addToCompare": "Add {{name}} to compare",
-      "removeFromCompare": "Remove {{name}} from compare",
-      "ratingAria": "{{rating}} of 10",
-      "clear": "Clear",
-      "pickOneMore": "Pick 1 more",
-      "compareCount": "Compare ({{count}})",
-      "compareError": "Couldn't compare these gyms. Please try again."
     }
   },
   "onboarding": {

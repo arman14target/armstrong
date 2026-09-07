@@ -222,3 +222,5 @@ Yes — **Bondi Beach**, **Bronte**, **Manly**, and **Maroubra** have free outdo
 ## Bottom Line
 
 Sydney rewards gyms near your train line or beach routine. Mix outdoor sessions with an indoor club for rainy weeks. Armstrong tracks every set so your progress survives gym switches.
+
+Australian high-volume arms, written as a log: [Lee Priest arm-day page](/bodybuilders/lee-priest/).

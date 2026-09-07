@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
-import { DownloadButtons } from "@/components/landing/DownloadButtons";
 import { LandingFooter } from "@/components/landing/LandingFooter";
 import { LandingHeroCTA } from "@/components/landing/LandingHeroCTA";
 import { LandingHeroVisual } from "@/components/landing/LandingHeroVisual";
@@ -259,7 +258,7 @@ export function LandingPage() {
           <p className="max-w-lg text-base text-dim sm:text-lg">
             {landingFooterCta.copy}
           </p>
-          <DownloadButtons layout="grid" />
+          <LandingHeroCTA centered className="mx-auto w-full" />
         </div>
       </section>
 

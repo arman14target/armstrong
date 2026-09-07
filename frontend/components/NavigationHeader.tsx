@@ -12,9 +12,9 @@ import { cn } from "@/lib/cn";
 
 const navLinks = [
   { href: "/blog/", key: "navigation.blog" },
+  { href: "/bodybuilders/", key: "navigation.bodybuilders" },
   { href: "/diet-planner/", key: "navigation.dietPlanner" },
   { href: "/gym-planner/", key: "navigation.gymPlanner" },
-  { href: "/gym-finder/", key: "navigation.gymFinder" },
 ] as const;
 
 interface NavigationHeaderProps {

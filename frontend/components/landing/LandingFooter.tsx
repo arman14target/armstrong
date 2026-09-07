@@ -6,6 +6,7 @@ import { cn } from "@/lib/cn";
 
 const footerLinkKeys = [
   { href: "/blog/", key: "navigation.blog" },
+  { href: "/bodybuilders/", key: "navigation.bodybuilders" },
   { href: "/diet-planner/", key: "navigation.dietPlanner" },
   { href: "/gym-planner/", key: "navigation.gymPlanner" },
   { href: "/app/", key: "navigation.app" },

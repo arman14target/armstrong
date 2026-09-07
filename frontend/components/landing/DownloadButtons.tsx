@@ -42,16 +42,26 @@ export function DownloadButtons({
   layout = "stack",
   className,
 }: DownloadButtonsProps) {
+  const visible = options.filter((option) => isDownloadAvailable(option.platform));
+  if (visible.length === 0) return null;
+
+  const gridCols =
+    visible.length >= 3
+      ? "sm:grid-cols-3"
+      : visible.length === 2
+        ? "sm:grid-cols-2"
+        : "sm:grid-cols-1";
+
   return (
     <div
       className={cn(
         layout === "grid"
-          ? "grid gap-3 sm:grid-cols-3 sm:gap-4"
+          ? cn("grid gap-3 sm:gap-4", gridCols)
           : "stack-md max-w-xl",
         className,
       )}
     >
-      {options.map((option) => (
+      {visible.map((option) => (
         <DownloadButton key={option.platform} {...option} />
       ))}
     </div>

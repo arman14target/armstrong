@@ -80,4 +80,6 @@ Small jumps beat big ego lifts. Even 2.5 lb (1 kg) per week compounds into serio
 
 A push pull legs routine works because it is simple, repeatable, and easy to measure. Pick your exercises, log every session, and progress gradually. Consistency beats perfection every time.
 
+If you have 45 minutes and want fewer sets, compare PPL to a [Blood & Guts 4-day HIT log](/bodybuilders/dorian-yates/). Same idea: write the working sets down.
+
 **Try it free:** Build a custom PPL or full-body split with Armstrong’s [free gym planner](/gym-planner/) — pick days, equipment, and experience level, then import the plan into the app.

@@ -222,3 +222,5 @@ Budget: **$10–$35/month**. Mid-tier: **$30–$70/month**. Premium: **$100–$2
 ## Bottom Line
 
 DFW rewards gyms close to home — traffic is brutal. Tour during your training hours, confirm AC quality, and log every workout. Armstrong keeps your training portable across the Metroplex.
+
+Metroflex energy without Olympia volume: [Ronnie Coleman 6-meal and heavy split log](/bodybuilders/ronnie-coleman/) (Arlington).

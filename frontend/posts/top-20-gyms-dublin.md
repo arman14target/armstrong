@@ -245,3 +245,5 @@ Budget: **€25–€40/month**. Mid-tier: **€50–€80/month**. Premium: **�
 ## Bottom Line
 
 Dublin gym prices reflect neighbourhood — Docklands premiums vs. suburban value. Pick a Luas-accessible club, tour during peak hours, and log every workout. Armstrong keeps your training history portable across any Dublin gym.
+
+Training in Ireland and want a contest-style split written as a log? See [John Quinn’s Dublin IFBB page](/bodybuilders/john-quinn/).

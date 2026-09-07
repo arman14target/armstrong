@@ -126,3 +126,5 @@ Sedentary people in a deficit benefit from 0.5–0.7 g/lb to preserve lean mass.
 ## Key Takeaway
 
 Multiply your body weight in pounds by 0.7–1.0. That is your daily protein target in grams. Hit it consistently from real food, supplement when needed, and adjust up during cuts. Protein is the macro worth tracking first.
+
+Contest-style examples (scaled down): [Jay Cutler meal timer](/bodybuilders/jay-cutler/) and [John Quinn’s Irish IFBB protein template](/bodybuilders/john-quinn/).

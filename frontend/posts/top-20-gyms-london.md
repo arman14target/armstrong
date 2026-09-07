@@ -226,3 +226,5 @@ Budget: **£20–£35/month**. Mid-tier: **£50–£100/month**. Premium: **£15
 ## Bottom Line
 
 London gym prices track postcode prestige. Train near work if you commute, or near home if you work remotely. Tour at 6 PM to test rack availability. Armstrong logs every set so your progress survives club switches.
+
+UK HIT in a peak-hour gym: [Dorian Yates Blood & Guts 4-day log](/bodybuilders/dorian-yates/).

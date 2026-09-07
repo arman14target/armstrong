@@ -153,6 +153,8 @@ const SLUG_SCENES = {
     "spacious American gym with free weight area, squat racks, and indoor lap pool visible through glass partition",
   "anytime-fitness-membership-guide":
     "compact 24-hour neighbourhood gym with keycard entry door, dumbbell rack and single squat rack under fluorescent lighting",
+  "mcfit-erfahrung":
+    "large European budget gym floor at night, yellow-black equipment accents, rows of strength machines and a free-weight area, empty after hours, fluorescent lights",
   "puregym-membership-guide":
     "modern UK budget gym in retail park unit with yellow accent equipment, squat racks and cardio machines, overcast daylight",
   "equinox-membership-guide":

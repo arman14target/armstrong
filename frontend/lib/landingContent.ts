@@ -70,6 +70,7 @@ export function getLandingHero(t: TFunction) {
     headline: t("landing.hero.headline"),
     subhead: t("landing.hero.subhead"),
     cta: t("landing.hero.cta"),
+    ctaSecondary: t("landing.hero.ctaSecondary"),
     ctaHint: t("landing.hero.ctaHint"),
   };
 }

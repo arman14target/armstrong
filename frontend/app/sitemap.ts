@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { athletes } from "@/lib/athletes";
 import { getSortedPostsData } from "@/lib/posts";
 import { absoluteUrl } from "@/lib/siteUrl";
 
@@ -34,13 +35,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
-      url: absoluteUrl("/gym-finder"),
+      url: absoluteUrl("/blog"),
       lastModified: new Date(),
       changeFrequency: "weekly",
-      priority: 0.85,
+      priority: 0.9,
     },
     {
-      url: absoluteUrl("/blog"),
+      url: absoluteUrl("/bodybuilders"),
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.9,
@@ -58,5 +59,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     ...blogPosts,
+    ...athletes.map((athlete) => ({
+      url: absoluteUrl(`/bodybuilders/${athlete.slug}`),
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 }

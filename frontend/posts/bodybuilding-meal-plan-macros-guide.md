@@ -105,6 +105,8 @@ Avoid plans that:
 
 Your meal plan should flex with your training block — bulk, cut, or maintenance.
 
+For a worked example of pro-style eating turned into a short log (not an Olympia copy), see [Jay Cutler’s meal-timer diet](/bodybuilders/jay-cutler/) and the [country bodybuilder logs](/bodybuilders/).
+
 ## Key Takeaway
 
 Set calories for your goal, prioritize protein, fill carbs and fats based on preference and performance, then track consistently for a few weeks. Nutrition is a skill. The lifters who measure it improve it.

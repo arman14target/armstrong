@@ -95,3 +95,5 @@ Armstrong combines workout logging with macro tracking and an AI coach, so your 
 ## Bottom Line
 
 What gets measured gets improved. Start logging today, progress every week, and let the numbers guide your next session instead of gym folklore.
+
+Want a split already written as a log? [Dorian Yates Blood & Guts (one working set)](/bodybuilders/dorian-yates/) and [Ronnie Coleman’s heavy 6-day grid](/bodybuilders/ronnie-coleman/) sit in the [bodybuilder log index](/bodybuilders/).
